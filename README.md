@@ -11,7 +11,8 @@ Lien direct, sans inscription : https://ibragpt.github.io/MuslimScout/
 - **Les cours à réviser en famille** : d'abord le cours, ensuite le quiz, pour chaque atelier (Qibla, Tasbih, Chasse au trésor, Autour du feu).
 - **Petits 3-5 ans** et **Grands 6-7 ans**.
 - Esprit scoutisme, forêt et feu de camp, animaux de la forêt, côté musulman visible.
-- Voix explicatives en français, tasbih en arabe avec voix humaine naturelle (Hisn al-Muslim / IslamHouse).
+- **Français / Deutsch** : switch FR | DE en haut de chaque écran, toute l'interface bascule en allemand simple.
+- Voix explicatives en français et en allemand, tasbih en arabe avec voix humaine naturelle (Hisn al-Muslim / IslamHouse).
 
 ## Contribuer
 
