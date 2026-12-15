@@ -1,0 +1,15 @@
+# Secrets — ne jamais publier
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Système et éditeurs
+.DS_Store
+.vscode/
+.idea/
+
+# Dépendances et builds éventuels
+node_modules/
+dist/
